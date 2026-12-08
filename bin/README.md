@@ -1,0 +1,7 @@
+**Standalone tools**
+
+- ```check_h_over_v.py```: Plots the digitized H/V curves on top of the original image from Carrasco et al. (2023). The background image is ```Screenshot_HV.png```. 
+- ```convert_initial_results.py```: Converts the analysis output of S. Staehler to MarsSpectGUI comatible json. The output is saved under the module root. There is also a copy under ```../data/spectral-fitting-parameters-DEFAULT.json```  
+- ```complete_time_windows.py```: The spectral fitting results are combined with the previous analysis of S. Staehler, which do not include the time windows for noise, P- and S-phases. The marsspectgui saves this information, but it is missing if the event is not yet processed with the GUI. This script reads the catalog and completes this missing information without changing any other parameters.
+- ```add_omega_exponent.py```: The script to add the default value for the exponent $\gamma=2$ for the Brune spectrum $w^\gamma$ term, where $w=f/f_c$, into the fitting results output file. This exponent is one of the parameters that the users can modify now, and needs to be in the initial spectral fitting output.
+- ```single_epoch.py```: Combines all channels in the original InSight inventory into single channel definition with a single epoch.

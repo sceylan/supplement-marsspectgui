@@ -1,0 +1,1 @@
+from ._sliders import QDoubleRangeSlider, QDoubleSlider, QRangeSlider

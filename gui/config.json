@@ -1,0 +1,33 @@
+{
+    "catalog": "data/Catalog_20240909.xml",
+    "inventory": "data/inventory_*.xml",
+    "sds-path": "data/sds",
+    "fitting-output-file": "spectral-fitting-parameters.json",
+    
+    "fitting-defaults": {
+        "event-settings": "WB:hf, BB:lf, LF:lf, HF:hf, VF:hf, 24:hf",
+        
+        "lf": {"cornerfrequency": 1, "cornerfreq-low": 0.5, "cornerfreq-high": 4,
+               "A0": -190, "A0-low": -195, "A0-high": -185,
+               "StoPratio": 5, "StoP-low": 3, "StoP-high": 7,
+               "tstar": 0.03, "tstar-low": 0.02, "tstar-high": 0.08,
+               "spectralwidth": 1.5, 
+               "amplification": 10, 
+               "f0": 2.4, 
+               "slope": 0, "omega": 2.0,
+               "Z": {"fminP": 0.1, "fmaxP": 1, "fminS": 0.1, "fmaxS": 1},
+               "N": {"fminP": 0.1, "fmaxP": 1, "fminS": 0.1, "fmaxS": 1},
+               "E": {"fminP": 0.1, "fmaxP": 1, "fminS": 0.1, "fmaxS": 1}},
+        "hf": {"cornerfrequency": 1, "cornerfreq-low": 0.5, "cornerfreq-high": 4,
+               "A0": -190, "A0-low": -195, "A0-high": -185,
+               "StoPratio": 5, "StoP-low": 3, "StoP-high": 7,
+               "tstar": 0.03, "tstar-low": 0.02, "tstar-high": 0.08,
+               "spectralwidth": 1.5, 
+               "amplification": 10, 
+               "f0": 2.4, 
+               "slope": 0, "omega": 2.0,
+               "Z": {"fminP": 0.1, "fmaxP": 6, "fminS": 0.1, "fmaxS": 6},
+               "N": {"fminP": 0.1, "fmaxP": 6, "fminS": 0.1, "fmaxS": 6},
+               "E": {"fminP": 0.1, "fmaxP": 6, "fminS": 0.1, "fmaxS": 6}}
+    }
+}
