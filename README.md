@@ -1,6 +1,21 @@
 # marsspectgui
 **Spectral fitting tool for marsquakes recorded by the InSight mission**
 
+## Installation and launch
+
+On macOS or Linux, use Python 3 with `venv` and `pip` in a graphical desktop session. From the repository root, the directory containing `start.py`, run:
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install PyQt5 pyqtgraph numpy scipy obspy matplotlib lxml tqdm
+python start.py
+```
+
+To launch again, return to the repository root, activate `.venv`, and run `python start.py`. The app resolves data paths relative to this directory.
+
+The bundled waveform cache covers the startup event `S1415a`. Fitting an event with missing waveforms or a cached origin that differs from the configured catalog requires a SeisComP Data Structure (SDS) waveform archive. If you have one, set `sds-path` in `gui/config.json` to its location. Use a writable copy of the repository because saving a fit updates `spectral-fitting-parameters.json` and the corresponding per-event JSON under `events/`.
+
 **Contributors directly involved in development, testing & design:** 
   - Savas Ceylan, ETH Zurich [@sceylan](https://github.com/sceylan)
   - Simon Staehler, ETH Zurich [@sstaehler](https://github.com/sstaehler)
